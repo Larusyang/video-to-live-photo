@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Open-source Video to Live Photo Converter</title>
+    <meta
+      name="description"
+      content="Open-source Video to Live Photo and GIF to Live Photo converter for iOS. Create iPhone-ready Live Photo assets from MP4, MOV, and GIF files."
+    />
+    <meta name="keywords" content="video to live photo, gif to live photo, live photo, iOS live photo, iPhone live photo converter" />
+    <meta property="og:title" content="Open-source Video to Live Photo Converter" />
+    <meta property="og:description" content="Create iOS Live Photo-ready assets from videos and GIFs." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://livephoto.online/video-to-live-photo" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        line-height: 1.5;
+      }
+      body {
+        margin: 0;
+        background: #fafafa;
+        color: #111;
+      }
+      main {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 72px 24px;
+      }
+      .hero {
+        display: grid;
+        gap: 28px;
+      }
+      .badge {
+        display: inline-flex;
+        width: fit-content;
+        border: 1px solid #ddd;
+        border-radius: 999px;
+        padding: 6px 12px;
+        color: #555;
+        background: white;
+        font-size: 14px;
+      }
+      h1 {
+        max-width: 760px;
+        font-size: clamp(42px, 7vw, 76px);
+        line-height: 0.96;
+        letter-spacing: -0.06em;
+        margin: 0;
+      }
+      p {
+        max-width: 700px;
+        font-size: 18px;
+        color: #444;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 8px;
+      }
+      a.button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0 18px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 650;
+      }
+      .primary {
+        background: #111;
+        color: #fff;
+      }
+      .secondary {
+        border: 1px solid #ddd;
+        color: #111;
+        background: #fff;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 16px;
+        margin-top: 56px;
+      }
+      .card {
+        border: 1px solid #e5e5e5;
+        border-radius: 20px;
+        padding: 22px;
+        background: #fff;
+      }
+      .card h2 {
+        margin-top: 0;
+        font-size: 18px;
+      }
+      code {
+        background: #f2f2f2;
+        border-radius: 6px;
+        padding: 2px 6px;
+      }
+      pre {
+        overflow: auto;
+        border-radius: 16px;
+        padding: 18px;
+        background: #111;
+        color: #fff;
+      }
+      @media (prefers-color-scheme: dark) {
+        body {
+          background: #080808;
+          color: #f8f8f8;
+        }
+        p, .badge {
+          color: #bbb;
+        }
+        .badge, .card, .secondary {
+          background: #111;
+          border-color: #292929;
+        }
+        .secondary {
+          color: #f8f8f8;
+        }
+        code {
+          background: #222;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <span class="badge">Open-source Live Photo toolkit</span>
+        <h1>Video to Live Photo converter for iOS.</h1>
+        <p>
+          Convert MP4, MOV, and GIF files into iPhone-ready Live Photo assets. This lightweight demo belongs to the open-source GitHub project.
+          For the full no-code browser workflow, use LivePhoto.Online.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="https://livephoto.online/video-to-live-photo">Open online converter</a>
+          <a class="button secondary" href="https://github.com/livephoto-online/video-to-live-photo">View on GitHub</a>
+        </div>
+      </section>
+
+      <section class="grid" aria-label="Features">
+        <article class="card">
+          <h2>Video to Live Photo</h2>
+          <p>Create still and motion assets from short MP4 or MOV files.</p>
+        </article>
+        <article class="card">
+          <h2>GIF to Live Photo</h2>
+          <p>Prepare animated GIFs for iOS Live Photo workflows.</p>
+        </article>
+        <article class="card">
+          <h2>Local FFmpeg CLI</h2>
+          <p>Run conversion locally with the open-source Node.js CLI.</p>
+        </article>
+      </section>
+
+      <section style="margin-top: 56px">
+        <h2>Quick start</h2>
+        <pre><code>npx video-to-live-photo ./input.mp4 --output ./livephoto-output</code></pre>
+      </section>
+    </main>
+  </body>
+</html>

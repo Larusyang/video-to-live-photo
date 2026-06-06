@@ -1,0 +1,21 @@
+{
+  "name": "@livephoto-online/livephoto-core",
+  "version": "0.1.0",
+  "description": "Core FFmpeg utilities for creating iOS Live Photo-ready still and motion assets from videos and GIFs.",
+  "keywords": [
+    "live photo",
+    "video to live photo",
+    "gif to live photo",
+    "ios live photo",
+    "ffmpeg"
+  ],
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

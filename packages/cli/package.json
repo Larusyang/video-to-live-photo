@@ -1,0 +1,26 @@
+{
+  "name": "video-to-live-photo",
+  "version": "0.1.0",
+  "description": "CLI to convert MP4, MOV, and GIF files into iOS Live Photo-ready still and motion assets.",
+  "keywords": [
+    "live photo",
+    "video to live photo",
+    "gif to live photo",
+    "ios live photo",
+    "iphone live photo",
+    "live wallpaper",
+    "ffmpeg"
+  ],
+  "type": "module",
+  "bin": {
+    "video-to-live-photo": "bin/video-to-live-photo.js"
+  },
+  "main": "src/cli.js",
+  "license": "MIT",
+  "dependencies": {
+    "@livephoto-online/livephoto-core": "workspace:*"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

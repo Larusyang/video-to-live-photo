@@ -1,0 +1,37 @@
+{
+  "name": "video-to-live-photo-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Open-source Video to Live Photo and GIF to Live Photo converter for iOS.",
+  "keywords": [
+    "live photo",
+    "video to live photo",
+    "gif to live photo",
+    "ios live photo",
+    "iphone live photo",
+    "live wallpaper",
+    "ffmpeg"
+  ],
+  "homepage": "https://livephoto.online/video-to-live-photo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/livephoto-online/video-to-live-photo.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/core",
+    "packages/cli"
+  ],
+  "scripts": {
+    "cli": "node packages/cli/bin/video-to-live-photo.js",
+    "demo": "npx serve packages/web-demo",
+    "test": "node packages/core/src/index.js --self-test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}

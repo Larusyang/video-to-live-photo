@@ -1,0 +1,6 @@
+.github/
+assets/
+examples/
+packages/web-demo/
+*.log
+.DS_Store
